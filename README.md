@@ -41,6 +41,7 @@ Generate terraform:
          Terraform
              ↓
        Deployment Plan
+  
   NOTE: This becomes a true Cloud Migration Copilot rather than a connectivity solution.
   
 ## 🔧 Features
