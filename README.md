@@ -2,7 +2,46 @@
 # AI-Driven Cloud Service Conversion Tool” (CCT) - Orchestration and Migration Agent for Azure to AWS Cloud Services, check the version as well
 ## Overview - AI-Driven Cloud Service Conversion Tool” (CCT) , test file here
 This AI-powered migration agent automates the transition of IAM policies, CI/CD pipelines, and cloud service configurations from Azure to AWS. Built with a modular architecture, it enables seamless integration of new services and ensures compliance, traceability, and operational continuity.
+The Interesting Connection:
+Level-1:
+--------
+Service mapping:
+Azure VM -> AWS EC2
 
+Level-2:
+-----------
+Generate terraform:
+  Azure ARM Template
+          ↓
+      Terraform
+          ↓
+   AWS Infrastructure
+
+ Level-3:
+ -----------
+   Migration assessment:
+   Input:
+     - Azure Architecture
+
+   Output:
+     - AWS equivalent services
+     - Cost estimation
+     - Unsupported services
+     - Migration complexity
+     
+ Level-4 (AI-Agent): 
+ --------------------
+  Azure Architecture Diagram
+             ↓
+          AI Agent
+             ↓
+  AWS Architecture Diagram
+             ↓
+         Terraform
+             ↓
+       Deployment Plan
+  NOTE: This becomes a true Cloud Migration Copilot rather than a connectivity solution.
+  
 ## 🔧 Features
 - IAM policy validation and migration (Azure AD → AWS IAM)
 - CI/CD pipeline mapping (Azure DevOps → AWS CodePipeline)
